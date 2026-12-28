@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ticha-citaren.local/schemas/book-schema.json",
+  "title": "Tichá čitáreň — Záznam knihy (v3)",
+  "type": "object",
+  "required": ["id", "title", "authors", "readingStatus", "notes", "readHistory", "binding", "dimensions", "placement", "createdAt", "updatedAt"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "authors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "author": { "type": "string" },
+    "description": { "type": "string" },
+    "year": { "type": "integer" },
+    "writtenDate": {
+      "type": "object",
+      "required": ["raw"],
+      "properties": {
+        "raw": { "type": "string" },
+        "yearStart": { "type": "integer" },
+        "yearEnd": { "type": "integer" },
+        "isApproximate": { "type": "boolean" }
+      }
+    },
+    "genre": { "type": "string" },
+    "language": { "type": "string" },
+    "isbn": { "type": "string" },
+    "rating": { "type": "number", "minimum": 1, "maximum": 5 },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "readingStatus": {
+      "type": "string",
+      "enum": ["wishlist", "reading", "read", "paused"]
+    },
+    "readHistory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "raw", "precision"],
+        "properties": {
+          "id": { "type": "string" },
+          "raw": { "type": "string" },
+          "precision": { "type": "string", "enum": ["day", "month", "year"] },
+          "dateIso": { "type": "string" },
+          "year": { "type": "integer" }
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "properties": {
+        "summary": { "type": "string" },
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "title", "text"],
+            "properties": {
+              "id": { "type": "string" },
+              "title": { "type": "string" },
+              "text": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "text", "tags", "kind", "createdAt", "updatedAt"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "text": { "type": "string" },
+          "location": { "type": "string" },
+          "tags": { "type": "array", "items": { "type": "string" } },
+          "kind": { "type": "string", "enum": ["thought", "quote", "knowledge", "question"] },
+          "createdAt": { "type": "string" },
+          "updatedAt": { "type": "string" }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["source", "updatedAt"],
+        "properties": {
+          "source": { "type": "string", "enum": ["human", "ai", "open-library"] },
+          "sourceUrl": { "type": "string" },
+          "model": { "type": "string" },
+          "updatedAt": { "type": "string" }
+        }
+      }
+    },
+    "createdAt": { "type": "string" },
+    "updatedAt": { "type": "string" }
+  }
+}

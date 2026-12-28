@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-28T08:26:10.716Z",
+  "gi": {
+    "file": "gi-probes.bin",
+    "width": 6.3,
+    "height": 3.6,
+    "depth": 6.8,
+    "position": [
+      0,
+      1.85,
+      -0.1
+    ],
+    "resolution": [
+      6,
+      4,
+      6
+    ],
+    "texWidth": 6,
+    "texHeight": 4,
+    "texDepth": 56,
+    "dataType": "uint16"
+  },
+  "env": {
+    "file": "room-env.bin",
+    "faceSize": 64,
+    "dataType": "uint16"
+  }
+}

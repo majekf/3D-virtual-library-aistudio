@@ -1,0 +1,202 @@
+{
+  "generatedAt": "2026-12-28T07:35:41.656Z",
+  "license": "CC0 1.0 Universal (Poly Haven)",
+  "textures": {
+    "black_walnut_veneer_01": {
+      "source": "https://polyhaven.com/a/black_walnut_veneer_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/black_walnut_veneer_01/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/black_walnut_veneer_01/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/black_walnut_veneer_01/arm.jpg"
+      },
+      "bytes": 1805855
+    },
+    "smoked_walnut_veneer": {
+      "source": "https://polyhaven.com/a/smoked_walnut_veneer",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/smoked_walnut_veneer/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/smoked_walnut_veneer/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/smoked_walnut_veneer/arm.jpg"
+      },
+      "bytes": 1287565
+    },
+    "old_wooden_floor_01": {
+      "source": "https://polyhaven.com/a/old_wooden_floor_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/old_wooden_floor_01/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/old_wooden_floor_01/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/old_wooden_floor_01/arm.jpg"
+      },
+      "bytes": 2105569
+    },
+    "velour_velvet": {
+      "source": "https://polyhaven.com/a/velour_velvet",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/velour_velvet/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/velour_velvet/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/velour_velvet/arm.jpg"
+      },
+      "bytes": 2560502
+    },
+    "knitted_fleece": {
+      "source": "https://polyhaven.com/a/knitted_fleece",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/knitted_fleece/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/knitted_fleece/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/knitted_fleece/arm.jpg"
+      },
+      "bytes": 3221263
+    },
+    "wool_boucle": {
+      "source": "https://polyhaven.com/a/wool_boucle",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/wool_boucle/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/wool_boucle/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/wool_boucle/arm.jpg"
+      },
+      "bytes": 4112566
+    },
+    "rough_linen": {
+      "source": "https://polyhaven.com/a/rough_linen",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/rough_linen/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/rough_linen/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/rough_linen/arm.jpg"
+      },
+      "bytes": 2944037
+    },
+    "brown_leather": {
+      "source": "https://polyhaven.com/a/brown_leather",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/brown_leather/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/brown_leather/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/brown_leather/arm.jpg"
+      },
+      "bytes": 1803559
+    },
+    "leather_red_03": {
+      "source": "https://polyhaven.com/a/leather_red_03",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "nor_gl": "/assets/polyhaven/textures/leather_red_03/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/leather_red_03/arm.jpg"
+      },
+      "bytes": 1206963
+    },
+    "fabric_leather_01": {
+      "source": "https://polyhaven.com/a/fabric_leather_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/fabric_leather_01/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/fabric_leather_01/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/fabric_leather_01/arm.jpg"
+      },
+      "bytes": 1500060
+    },
+    "byzantine_stone_wall": {
+      "source": "https://polyhaven.com/a/byzantine_stone_wall",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/byzantine_stone_wall/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/byzantine_stone_wall/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/byzantine_stone_wall/arm.jpg"
+      },
+      "bytes": 2783911
+    },
+    "castle_wall_varriation": {
+      "source": "https://polyhaven.com/a/castle_wall_varriation",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "files": {
+        "Diffuse": "/assets/polyhaven/textures/castle_wall_varriation/diffuse.jpg",
+        "nor_gl": "/assets/polyhaven/textures/castle_wall_varriation/nor_gl.jpg",
+        "arm": "/assets/polyhaven/textures/castle_wall_varriation/arm.jpg"
+      },
+      "bytes": 1831386
+    }
+  },
+  "models": {
+    "sofa_03": {
+      "source": "https://polyhaven.com/a/sofa_03",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/sofa_03/sofa_03_1k.gltf",
+      "bytes": 668033
+    },
+    "sofa_02": {
+      "source": "https://polyhaven.com/a/sofa_02",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/sofa_02/sofa_02_1k.gltf",
+      "bytes": 427171
+    },
+    "throw_pillows_01": {
+      "source": "https://polyhaven.com/a/throw_pillows_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/throw_pillows_01/throw_pillows_01_1k.gltf",
+      "bytes": 1194408
+    },
+    "fancy_picture_frame_02": {
+      "source": "https://polyhaven.com/a/fancy_picture_frame_02",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/fancy_picture_frame_02/fancy_picture_frame_02_1k.gltf",
+      "bytes": 1728120
+    },
+    "mantel_clock_01": {
+      "source": "https://polyhaven.com/a/mantel_clock_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/mantel_clock_01/mantel_clock_01_1k.gltf",
+      "bytes": 2427220
+    },
+    "brass_vase_01": {
+      "source": "https://polyhaven.com/a/brass_vase_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/brass_vase_01/brass_vase_01_1k.gltf",
+      "bytes": 842226
+    },
+    "antique_ceramic_vase_01": {
+      "source": "https://polyhaven.com/a/antique_ceramic_vase_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/antique_ceramic_vase_01/antique_ceramic_vase_01_1k.gltf",
+      "bytes": 525941
+    },
+    "book_encyclopedia_set_01": {
+      "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+      "bytes": 3261046
+    },
+    "vintage_oil_lamp": {
+      "source": "https://polyhaven.com/a/vintage_oil_lamp",
+      "license": "CC0 1.0",
+      "resolution": "1k",
+      "entry": "/assets/polyhaven/models/vintage_oil_lamp/vintage_oil_lamp_1k.gltf",
+      "bytes": 2070002
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Tichá čitáreň",
+  "description": "Virtuálna osobná knižnica v atmosfére neskorého jesenného večera. Nadýchni sa. Chvíľu zostaň.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
